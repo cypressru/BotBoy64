@@ -146,8 +146,7 @@ the N64brew Game Jam 2025. It runs on real hardware with an Expansion Pak.
 | Who | What |
 |-----|------|
 | **Cypress** (Psyops Studio) | Engine and rendering, level and collision pipeline, player and camera, menus, saves, multiplayer, cutscenes, enemy AI |
-| **Nevedeven** | Enemy AI (rat patrols and pounce, turrets, security droids, bulldozer), player controls and physics (triple jump, full-body controls), sound integration, performance work |
-| **Nupi** | Enemy AI, player controls |
+| **Nevedeven** (Nupi) | Enemy AI (rat patrols and pounce, turrets, security droids, bulldozer), player controls and physics (triple jump, full-body controls), sound integration, performance work |
 | **Dakota** (DakodaComposer) | Music and sound effects |
 | **DC.all** | Lead art, map design, 3D modelling and animation |
 | **Statyc Tyr** | Concept art and character design |
