@@ -1,0 +1,19 @@
+# Build output
+/build/
+/filesystem/
+*.z64
+*.v64
+*.n64
+
+# Emulator saves
+*.eeprom
+*.sra
+*.srm
+
+# Debug logs written by the run scripts
+crash_logs.txt
+rdp_logs.txt
+stress_test_results.txt
+
+__pycache__/
+*.pyc

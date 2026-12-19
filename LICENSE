@@ -1,0 +1,25 @@
+BotBoy!64 uses a split license.
+
+Source code
+-----------
+
+Unless a source file states otherwise, the C source code, headers, build files,
+and repository scripts are licensed under the MIT License in LICENSE-CODE.
+
+Game content and intellectual property
+--------------------------------------
+
+The MIT License does not apply to filesystem/, screenshots, promotional images,
+or other bundled game content. Artwork, animation, audio, music, level designs,
+character designs, writing, logos, and other game content remain the property
+of their respective copyright holders. Those materials are included so the
+game can be built and studied. No permission is granted to copy, modify,
+redistribute, or use them in another project without permission from the
+relevant copyright holder.
+
+BotBoy and the associated character design and characterization are
+proprietary to Cypress. No license to use the character or related branding is
+granted.
+
+Third-party dependencies retain their own licenses and are not covered by
+either license in this repository.
